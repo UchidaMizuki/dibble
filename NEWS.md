@@ -1,3 +1,7 @@
+# dibble (development version)
+
+* Updated the maintainer email address to dev@uchidamizuki.com.
+
 # dibble 0.3.2
 
 * Support `.data` and `.env` pronouns in `filter()` (#30).
