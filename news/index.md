@@ -1,5 +1,9 @@
 # Changelog
 
+## dibble (development version)
+
+- Updated the maintainer email address to <dev@uchidamizuki.com>.
+
 ## dibble 0.3.2
 
 CRAN release: 2026-01-16

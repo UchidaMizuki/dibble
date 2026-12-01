@@ -8,6 +8,7 @@ the operations on the measures are broadcasted by dimension names.
 ## Installation
 
 ``` r
+
 # the released version from CRAN:
 install.packages("dibble")
 
@@ -19,6 +20,7 @@ devtools::install_github("UchidaMizuki/dibble")
 ## Examples
 
 ``` r
+
 library(dibble)
 library(dplyr)
 library(tidyr)
@@ -27,6 +29,7 @@ library(tidyr)
 ### Broadcasting
 
 ``` r
+
 arr1 <- array(1:6, c(2, 3), list(axis1 = letters[1:2], axis2 = letters[1:3]))
 arr2 <- array(1:2, 2, list(axis2 = letters[1:2]))
 
@@ -85,6 +88,7 @@ dibble provides some dplyr methods as follows,
 #### From a data.frame
 
 ``` r
+
 df <- expand_grid(axis1 = letters[1:2], axis2 = letters[1:2]) |>
   mutate(value1 = row_number(), value2 = value1 * 2)
 
@@ -140,6 +144,7 @@ df |>
 dibble provides some dplyr methods as follows,
 
 ``` r
+
 # from an array with dimension names
 arr <- array(1:4, c(2, 2), list(axis1 = letters[1:2], axis2 = letters[1:2]))
 

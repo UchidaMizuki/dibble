@@ -15,4 +15,4 @@ Useful links:
 
 ## Author
 
-**Maintainer**: Mizuki Uchida <uchidamizuki@vivaldi.net>
+**Maintainer**: Mizuki Uchida <dev@uchidamizuki.com>
